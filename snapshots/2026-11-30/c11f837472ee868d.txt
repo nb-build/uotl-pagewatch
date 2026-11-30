@@ -1,0 +1,251 @@
+PrintReleaf and CEO Juice Launch ERP Integration for e-automate Dealers - WhatTheyThink
+
+Search News & Articles
+
+Sign In
+Become a Member
+
+Quarterly
+Commentary & Analysis
+News
+Data
+Video
+Webinars
+Magazine
+
+SECTIONS
+
+PrintStats
+
+Wide-Format & Signage
+
+Packaging
+
+Software
+
+Finishing & Embellishment
+
+Digital & Inkjet
+
+Textiles & Apparel
+
+Offset
+
+Print Geeks
+
+FEATURED
+Artificial Intelligence Resource Center
+Printing United Expo
+2026 Technology Outlook
+Installations and Placements
+In Memoriam
+
+PrintReleaf and CEO Juice Launch ERP Integration for e-automate Dealers
+
+Monday, October 05, 2026
+
+Press release from the issuing company
+
+DENVER, CO – PrintReleaf today announced a new integration with CEO Juice that connects PrintReleaf directly to e-automate, the most widely used service management system among North American office technology dealers. The integration runs through CEO Juice's ID136 API and is available now for any e-automate dealer that subscribes to ID136.
+
+Most PrintReleaf use by MPS dealers draws page volume from Device Collection Agents (DCAs) or spreadsheet uploads. A DCA can miss devices that aren't on a network or record rogue meter reads, so the volume in PrintReleaf sometimes comes in different from the volume on the client's bill.
+
+Connecting to e-automate billing data gives dealers:
+
+Complete coverage: devices that were never connected to a DCA are included.
+
+Accuracy: pages reforested or offset in PrintReleaf match the pages on the client's invoice.
+
+Easier management: switching DCAs has no effect on PrintReleaf, so there's no customer-by-customer migration.
+
+Easier scaling: when a dealer acquires an MPS provider, moving those clients into its e-automate database brings them into PrintReleaf too.
+
+Billing model options: dealers can align PrintReleaf with actuals only, or with base allowances plus actuals.
+
+"When a client asks how their pages were counted, a dealer should be able to point to the invoice," said Jordan Darragh, CEO of PrintReleaf. "Now they can, and the integration takes much of the friction out of the acquisitions and DCA changes that are so common in the MPS Dealer channel right now."
+
+"We are always happy to connect e-automate to the tools our clients’ businesses depend on," said Gary Lavin, Founder at CEO Juice. "More of our clients are hearing sustainability questions from their customers, and the PrintReleaf integration lets them answer with data they already trust."
+
+Availability
+
+Dealers subscribe to ID136 through CEO Juice, receive their API credentials, and register their CEO Juice server in PrintReleaf. To get started, contact PrintReleaf or visit the ID136 page on the CEO Juice website and subscribe.
+
+Share on LinkedIn
+
+Share via Email
+
+Video Center
+
+Cool Tools with Mary Schilling: DCC Group's Hybrid DTF Technology
+
+Müller Martini's Evolution Toward the Smart Factory
+
+This Video Is Brought To You By The Letter E
+
+More Video
+
+Recent Printing Industry News
+
+Monday, November 30, 2026
+
+FESPA 2027 Brings the Global Print Community to Munich, with New MERCH Show Making Its Debut
+
+Komori America Celebrates Grand Reopening of Its Center of Excellence in Rolling Meadows
+
+HP to Run 3 Production Presses at Dscoop Edge Charlotte
+
+Worth Higgins & Associates Selects Sentinel Ink Management Systems for Two New Komori Presses
+
+Taktiful to Launch Taktisphere Pro on December 1st During Taktisphere Live! Season 2 Kickoff
+
+Imagink Grows Markets and Drives Revenue with Agfa Jeti Tauro H3300 UHS
+
+AlphaGraphics Named a 2026 Top Franchise for Veterans
+
+Ultimate Tech Expands Finishing Automation with Support for the Horizon BBS-56 in Ultimate Bindery®
+
+PaperSpecs [unboxed] Reveals 2027 Print Design Trends on Dec. 3
+
+The Cannata Report Announces 2026 Office Technology Industry Frank Awards at Annual Gala
+
+Designed with Intent: The Rise of Regenerated Acrylic in Premium Spaces
+
+Japanese Print Service Provider Optimizes Print Production with the HEIDELBERG Portal
+
+Beautifully Presented Failures: Is AI Making Packaging Less Creative?
+
+PICA Introduces New Coloring Book to Inspire the Next Generation of Print Professionals
+
+Christmas Comes Early for the Third Sector Thanks to the UK's Top Print Platform
+
+Meteor Inkjet Celebrates King's Award for Enterprise 2026 in Sustainability at Official Presentation
+
+Canson Puts Recycled Content Under the Microscope at Paris Packaging Week
+
+BW Converting Expands Flexographic Press Portfolio with Acquisition of Italian Flexible Packaging Press Manufacturer Expert srl
+
+NUtec Digital Ink Launches Multi-Platform Hybrid Ink for Mimaki® UV Printers
+
+Proforma Celebrates Record-Breaking Year of Award Wins
+
+Color-Logic Announces Support for Macintosh and Windows Versions of Adobe Creative Cloud 2027
+
+Love Paper Week Returns In 2027 Following Widespread Industry Support
+
+5 Simple Tricks to Save More on Laminating Supplies
+
+AWA Sleeve Label Awards 2026 Winners Announced
+
+Understanding Is the Foundation of Excellence
+
+DuPont™ Cyrel® Named Premium Supplier Winner at ABFLEXO Awards
+
+US Lifts 50% Tariff on Canadian-Made Egg Cartons
+
+James Cropper Collaboration with EXP on Paper Portal Earns Design Week Recognition
+
+Industry veterans John-Paul Burton and Stephen Gilbert join ColDesi to support continued growth across the United Kingdom and European markets.
+
+Why the Future of Co-Packing Belongs to Those Who Invest in Others
+
+FDEA Recognizes Polytag as Trusted Technology Provider for Food and Drink Exporters
+
+Sustainable Garment Packaging Gains Momentum as E-Commerce Demand Grows
+
+Mondi Enhances Its High-Speed Inkjet Paper Portfolio with Application-Specific Solutions
+
+Korozo Group Earns Double Success for Flexible Packaging Innovations at Crescents and Stars for Packaging Awards
+
+Cold Chain Smart Packaging Advances as RFID and Temperature Monitoring Adoption Expands
+
+PostcardMania Accelerates Direct Mail Automation Push With Wave of New Local Campaign Products
+
+Free AI Webinar Just Announced
+
+Sovereign Labelling Machines Opens New Factory to Deliver Growth
+
+Pixometry Introduces an Automated Portrait Workflow and Black and White Colorization
+
+Adestor Self-Adhesives Completes Major Business Transformation with SAP Go-Live
+
+ACG Launches QualiShield® CL60-AI
+
+Retailers Should Plan for Last-Minute Holiday Shopping in Beauty and Apparel This Year
+
+ALASKA® BARRIER GREASE Shows Strong Grease Resistance in Comparative Food Packaging Tests
+
+PDF.dk Brings Prepress Tools to the Browser, the Desktop and Automated Folders
+
+What Does A Web Cleaning System Actually Remove?
+
+Packative Opens Free Public Beta for Browser-Based Packaging CAD
+
+Packaging Designed to Use Less Material May Create More Waste
+
+Paser Brings PDF Preflight for Print to iPhone and Android
+
+King Pack Machinery Discusses Filling and Packaging Line Integration at CIPM 2026
+
+New Wix App Pairs Print Proofs with Revised Quotes
+
+Rooted in China, Connecting the World: A 17-Year Insider’s View of the Labels and Package Printing Industry’s Transformation
+
+VIATT 2027 Names Thailand as Its Inaugural Partner Country
+
+Deluxe CTDO Yogaraj Jayaprakasam wins 2026 GeorgiaCIO ORBIE Award
+
+Deluxe to Webcast Upcoming Investor Day Activities
+
+Verista Highlights LABELQ Print and Inspection Verification System
+
+Keeping Guatemala’s Caribbean Forests Standing: A Conservation Success Story
+
+Deluxe Merchant Services Wins Best Customer Service Award
+
+Roby Trade Expands B2B Marketplace to 35 Languages
+
+Circularity Needs Markets for Recovered Materials
+
+Bioplastic Packaging Market to Reach USD 87.6 Billion by 2035 as Flexible Packaging Demand Grows
+
+Efficiency is the Beverage Industry’s New Growth Engine
+
+Polytag Comment: European Week for Waste Reduction 2026
+
+KT-Digital Presents Software Suite for Print Providers: Web-to-Print, ERP and Preflight
+
+SupplyOne Highlights Custom Corrugated Packaging Design for Product Protection, Brand Differentiation, and Supply Chain Efficiency
+
+CraftyWand Connects Box Dielines to Interactive 3D Previews
+
+Contact Us
+
+Member Center
+Premium membership, reset password,
+set email and notification preferences.
+
+Explore
+
+About
+
+Editorial Team
+
+Reprints
+
+Syndication
+
+Submit Your News
+
+Marketing Programs
+
+Advertising
+
+Media Planner
+
+Lead Gen
+
+Custom Content Development
+
+Video Production
+
+Copyright © WhatTheyThink. All Rights Reserved. | Privacy Policy | Terms
