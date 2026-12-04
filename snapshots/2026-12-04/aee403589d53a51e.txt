@@ -1,0 +1,163 @@
+Podium - Status
+
+Podium - Status Page
+
+Contact Support
+
+Get updates
+
+EmailSlackMicrosoft TeamsGoogle ChatWebhookRSSAtomAPI
+
+Contact Support
+
+Get updates
+
+EmailSlackMicrosoft TeamsGoogle ChatWebhookRSSAtomAPI
+
+Experiencing partial outage
+
+Report an Issue
+
+VinSolutions Data Delayed
+Identified·Major outage
+
+We are seeing delays in receiving VinSolutions data for appointments and Customer Updates. They are aware of the issue and are actively working to resolve.
+
+December 04, 2026 at 2:53 PMUTC
+
+Subscribe
+
+EmailWebhook
+
+DEC6
+Secure messaging DB Upgrade
+Planned·10:00 AM – 10:30 AMUTC·30 minutes
+
+We are planning an scheduled DB upgrade. During this time the database for secure messaging will be down, and secure messages will fail to send.
+
+December 01, 2026 at 3:24 PMUTC
+
+Subscribe
+
+EmailWebhookAdd to calendar
+
+Automations - Major outage
+
+Automations
+
+Major outage
+
+Bulk Messaging - Operational
+
+Bulk Messaging
+
+Operational
+
+Contacts - Operational
+
+Contacts
+
+Operational
+
+Messaging - Operational
+
+Messaging
+
+Operational
+
+Mobile - Operational
+
+Mobile
+
+Operational
+
+Payments - Operational
+
+Payments
+
+Operational
+
+Podium Services - Operational
+
+Podium Services
+
+Operational
+
+Public API - Operational
+
+Public API
+
+Operational
+
+Reviews - Operational
+
+Reviews
+
+Operational
+
+Surveys - Operational
+
+Surveys
+
+Operational
+
+LeadDrive - Operational
+
+LeadDrive
+
+Operational
+
+Phones - Operational
+
+Phones
+
+Operational
+
+Web Application - Operational
+
+Web Application
+
+Operational
+
+Webchat - Operational
+
+Webchat
+
+Operational
+
+Marketplace - Operational
+
+Marketplace
+
+Operational
+
+AI Employee - Operational
+
+AI Employee
+
+Operational
+
+Appointments - Major outage
+
+Appointments
+
+Major outage
+
+Recent notices
+Show history
+
+Show history
+
+Show notice history
+
+Powered by Instatus
+
+© Podium Corp Inc. 2026
+
+Terms & Conditions | Privacy
+
+UTC
+
+UTC
+
+UTC
