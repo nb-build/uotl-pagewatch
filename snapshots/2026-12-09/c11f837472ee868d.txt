@@ -1,0 +1,157 @@
+PrintReleaf and CEO Juice Launch ERP Integration for e-automate Dealers - WhatTheyThink
+
+Search News & Articles
+
+Sign In
+Become a Member
+
+Quarterly
+Commentary & Analysis
+News
+Data
+Video
+Webinars
+Magazine
+
+SECTIONS
+
+PrintStats
+
+Wide-Format & Signage
+
+Packaging
+
+Software
+
+Finishing & Embellishment
+
+Digital & Inkjet
+
+Textiles & Apparel
+
+Offset
+
+Print Geeks
+
+FEATURED
+Artificial Intelligence Resource Center
+Installations and Placements
+In Memoriam
+
+PrintReleaf and CEO Juice Launch ERP Integration for e-automate Dealers
+
+Monday, October 05, 2026
+
+Press release from the issuing company
+
+DENVER, CO – PrintReleaf today announced a new integration with CEO Juice that connects PrintReleaf directly to e-automate, the most widely used service management system among North American office technology dealers. The integration runs through CEO Juice's ID136 API and is available now for any e-automate dealer that subscribes to ID136.
+
+Most PrintReleaf use by MPS dealers draws page volume from Device Collection Agents (DCAs) or spreadsheet uploads. A DCA can miss devices that aren't on a network or record rogue meter reads, so the volume in PrintReleaf sometimes comes in different from the volume on the client's bill.
+
+Connecting to e-automate billing data gives dealers:
+
+Complete coverage: devices that were never connected to a DCA are included.
+
+Accuracy: pages reforested or offset in PrintReleaf match the pages on the client's invoice.
+
+Easier management: switching DCAs has no effect on PrintReleaf, so there's no customer-by-customer migration.
+
+Easier scaling: when a dealer acquires an MPS provider, moving those clients into its e-automate database brings them into PrintReleaf too.
+
+Billing model options: dealers can align PrintReleaf with actuals only, or with base allowances plus actuals.
+
+"When a client asks how their pages were counted, a dealer should be able to point to the invoice," said Jordan Darragh, CEO of PrintReleaf. "Now they can, and the integration takes much of the friction out of the acquisitions and DCA changes that are so common in the MPS Dealer channel right now."
+
+"We are always happy to connect e-automate to the tools our clients’ businesses depend on," said Gary Lavin, Founder at CEO Juice. "More of our clients are hearing sustainability questions from their customers, and the PrintReleaf integration lets them answer with data they already trust."
+
+Availability
+
+Dealers subscribe to ID136 through CEO Juice, receive their API credentials, and register their CEO Juice server in PrintReleaf. To get started, contact PrintReleaf or visit the ID136 page on the CEO Juice website and subscribe.
+
+Share on LinkedIn
+
+Share via Email
+
+Video Center
+
+Voice of the Customer: Walker 360
+
+Living Ink Scores Prestigious TIME Recognition
+
+The Label Factory: An Agile, Mid-Sized Converter Challenging the Status Quo
+
+More Video
+
+Recent Printing Industry News
+
+Wednesday, December 09, 2026
+
+Esko Opens 2027 Dot Awards to Celebrate Excellence in Flexographic Printing
+
+Taktisphere Live to Explore How Paper Choices Shape a Luxury Print Experience
+
+The 13th International Landscape Photographer of the Year 2026 Winners Announced!
+
+Coca-Cola, Unilever, Tesco and Nestlé Headline Major Brand Line-Up for Packaging Innovations & Empack 2027
+
+PPC Expands EPR Resources to Help Paperboard Packaging Industry Navigate Evolving Policies
+
+Sheridan Donates $1,500 to Two Charities Through Holiday Wish Campaign
+
+EPS Launches the XD-AQ: Industry-First High Viscosity Inkjet Printer for High-Quality Digital Printing on Fiber Packaging
+
+How Extended Content Labels Enhance Consumer Engagement in Connected Packaging Campaigns
+
+FESPA Brings the “G20 of the Printing Industry” to the Middle East with FLEX
+
+SPI 2027: Gearing Up for a Record Edition and Introducing Career Connect
+
+Packaging Production Supply Chain Unites at Empack
+
+20+ Years of AWP™: Leading the Way to Solvent ZERO
+
+ROTOCON Expands Label Finishing Portfolio with RSV and RSV-P inspection, Slitting and Rewinding Machines
+
+Hanthilia Adds Direct Sublimation Capacity Capable of 3.2-Metre Seamless Printed Fabric
+
+BOBST Certified Die-Maker Program Strengthens Tooling Standards and Production Performance for Johnson Steel Rule Die and Diebec
+
+TOPPAN to Add New Line at Singapore FC-BGA Substrate Plant for Mass Production of Advanced Products
+
+eVent Fabrics Expands Partnership with WHITESPACE
+
+Epson Joins Rapidus CORE
+
+Consumer Packaging Evolves as Sustainable Materials Gain Demand
+
+Contact Us
+
+Member Center
+Premium membership, reset password,
+set email and notification preferences.
+
+Explore
+
+About
+
+Editorial Team
+
+Reprints
+
+Syndication
+
+Submit Your News
+
+Marketing Programs
+
+Advertising
+
+Media Planner
+
+Lead Gen
+
+Custom Content Development
+
+Video Production
+
+Copyright © WhatTheyThink. All Rights Reserved. | Privacy Policy | Terms
