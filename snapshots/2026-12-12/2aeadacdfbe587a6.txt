@@ -1,0 +1,351 @@
+What's New: RingCentral Product Updates
+
+Skip to main content
+
+Small Business
+
+Enterprise
+
+Developers
+
+Talk to an expert:(800) 574 5290
+Support
+
+Login
+
+ProductsSolutionsPlans & PricingPartnersResourcesCompany
+
+What’s new at RingCentral
+
+Driving human and AI orchestration
+
+AI Conversation Expert
+Get insights on AI Receptionist calls
+
+ACE analyzes AI Receptionist calls alongside your team’s. See common topics, outcomes, and sentiment in one place, and know which calls need a person.
+
+AI Business Communications
+Keep legitimate business calls from being ignored
+
+Number Reputation Service verifies your business, registers eligible RingEX numbers, monitors for spam labels, and helps correct inaccurate ones, giving your calls a better chance.
+
+RingCX
+Handle RingCX interactions in Teams or the RingCentral mobile app
+
+RingEX and RingCX run together inside the RingCentral mobile app and Microsoft Teams. Agents stay in the app they already have open instead of switching tools.
+
+Products
+
+RingEX
+
+Team Chat
+
+AI Meetings
+
+Business Phone
+
+Fax
+
+SMS
+
+RingCX
+
+Webinars & Events
+
+Features
+
+Phones and headsets
+
+Partners
+
+Global service providers
+
+Channel partners
+
+ISV partners
+
+Hardware partners
+
+Connectivity partners
+
+Affiliate partners
+
+Strategic alliances
+
+Open Ecosystem
+
+Developer platform
+
+APIs
+
+App gallery
+
+LLM Plugins & MCPs
+
+Learning
+
+What's new
+
+Resource center
+
+Blog
+
+Customer stories
+
+Newsroom
+
+Events & Webinars
+
+Company
+
+About Us
+
+Leadership
+
+Investor relations
+
+Ventures
+
+Trust Center
+
+Corporate Responsibility
+
+Careers
+
+Help & Support
+
+RingCentral app login
+
+Admin portal login
+
+Customer support
+
+Download app
+
+View demo
+
+Contact sales
+
+Don’t see the feature you want?
+
+Tell us, and vote on ideas from other customers.
+
+Submit an idea
+
+Resources
+
+Get answers, how-to guides, and help when you need it.
+
+Visit support
+
+See how businesses like yours use RingCentral every day.
+
+Read their stories
+
+See what’s new in action.
+
+Watch the webinars
+
+How can we help? Contact us
+
+LegalPrivacyCookie NoticeSite MapAccessibilityContact UsCookie PreferencesDo not sell or share my personal data RingCentral, Inc. All rights reserved.
+
+All updatesAI Customer Experience (RingCX)AI Receptionist (AIR)AI Representative (AIR Pro)AI Conversation Expert (ACE)AI Meetings (AIM)
+
+All updates
+
+November 19, 2026
+
+AI Representative (AIR Pro)
+
+Start with healthcare and financial services skills already built
+
+AIR Pro early access now includes industry accelerators for healthcare and financial services. Business teams start from pre-built skills instead of building each workflow from scratch. For healthcare, that means patient identity checks, appointment booking, clinical questions, prescription refills, and billing and post-visit follow-ups. For financial services, that means identity checks, account and card questions, appointment booking, and fraud escalation.
+
+AI Receptionist (AIR)
+
+Book appointments straight into Calendly
+
+AI Receptionist now connects to Calendly, in addition to Google and Outlook calendars, so bookings trigger Calendly's confirmations, reminders, and connected tools.
+
+AI Receptionist (AIR)
+
+Capture appointment requests
+
+Every appointment request lands in your inbox with what the caller wants, when, and how to reach them. Confirming takes one quick callback, no booking link or calendar integration needed.
+
+AI Receptionist (AIR)
+
+Send every lead and appointment to a Google Sheet
+
+Run your back office on a spreadsheet instead of a CRM? Connect your Google account and AIR writes each captured lead and booked appointment to your sheet in real time.
+
+AI Conversation Expert (ACE)
+
+Ask ACE questions about your calls
+
+Type a question in plain language, like why customers are canceling, and get an answer backed by real calls, without building a report or pinging an analyst.
+
+AI Conversation Expert (ACE)
+
+Build ACE dashboards that fit your team
+
+Drag and drop metric cards and trend charts, or start from a role based template. Save your filters and schedule exports so reports land when you need them.
+
+AI Conversation Expert (ACE)
+
+Get AI help writing stronger scorecards
+
+ACE reviews your scorecard questions as you write them, then suggests clearer wording so each one measures what you intend.
+
+AI Customer Experience (RingCX)
+
+Supervise AI agents and people together
+
+Watch live AI agent conversations next to your human queues, step in when a call goes off track, and keep every customer on the right path to a resolution.
+
+AI Customer Experience (RingCX)
+
+AI Quality Management for AI agents
+
+Apply the same scorecards you use for people to AI agent interactions. See where AI agents perform well, where they fall short, and what to fix first.
+
+AI Customer Experience (RingCX)
+
+Interaction Analytics for AI agents
+
+Analyze every AI agent conversation for topics, sentiment, and trends. Spot what customers ask most and where the AI needs better answers or a handoff.
+
+AI Customer Experience (RingCX)
+
+Workforce Management for AI agents
+
+Plan for AI and human capacity together. Forecast volume, see how much AI handles, and schedule your team around the work that still needs a person.
+
+AI Customer Experience (RingCX)
+
+Launch RingCX faster with AI onboarding
+
+Set up RingCX with step by step guidance from AI. Connect your channels, build your first workflows, and go live without waiting on a services team.
+
+AI Customer Experience (RingCX)
+
+Agents See Peer Workload Live
+
+Agents can now see what their peers are currently working on, showing how work is spread across the team live. This lets agents adjust their own priorities and step in to help when task volume spikes, without any supervisor-level controls such as whisper or barge-in.
+
+AI Meetings (AIM)
+
+RingCentral Video Now Hosts 300 Participants
+
+Host bigger all-hands, department syncs, and training sessions with room for 300 participants, a free upgrade for all paid RingEX users at zero extra cost.
+
+October 15, 2026
+
+AI Receptionist (AIR)
+
+Customize AI Receptionist's tone and pace
+
+Set AI Receptionist's personality, response detail, and speaking pace. Keep it warm and thorough, or quick and to the point, so every call sounds like your business.
+
+AI Receptionist (AIR)
+
+Manage AI Receptionist in your RingCentral desktop app
+
+Check your setup, monitor activity, and make quick changes right in the RingCentral desktop app, fully synced with the admin portal.
+
+AI Receptionist (AIR)
+
+Offer help before transfer
+
+AI Receptionist can now ask what callers need before it transfers, and handles it when it can. Fewer routine calls reach your team, and callers stop getting bounced around.
+
+AI Receptionist (AIR)
+
+Faster transfers for callers who know the extension
+
+AI Receptionist can now transfer by keypad input. Callers who already know who they want can enter the extension at any point in the call and reach that person instantly.
+
+AI Receptionist (AIR)
+
+New Channels tab: Connect AI Receptionist to your numbers in one place
+
+The new Channels tab in AIR Studio shows all your company phone numbers in one place. Choose which numbers to connect to the AI Receptionist so it can start answering calls.
+
+AI Receptionist (AIR)
+
+Turn your IVR to AI Receptionist in minutes
+
+Turn your existing IVR into a working AI Receptionist draft in minutes, with business hours, locations, and call rules carried over. Review, test, and go live instead of starting from scratch.
+
+AI Receptionist (AIR)
+
+Catch every new lead and know every returning caller
+
+Get an email the moment your AI Receptionist captures a lead, or choose a daily or weekly digest. When a customer calls more than once, all their conversations are saved in one lead record.
+
+AI Receptionist (AIR)
+
+Know how every call went without opening the dashboard
+
+Get an email after each AI Receptionist call with the summary, transcript, and outcome, so your team sees what happened while it's still fresh. On busy days, summaries roll into an hourly digest so your inbox stays manageable.
+
+AI Receptionist (AIR)
+
+Send customizable booking link texts
+
+Show or hide your company name and add up to 100 characters of your own, like parking directions or a cancellation policy, to the SMS AI Receptionist sends with your booking link.
+
+AI Receptionist (AIR)
+
+Answer calls in Japanese
+
+Japanese joins AIR's supported languages, so those callers get the same experience as everyone else.
+
+AI Customer Experience (RingCX)
+
+Hold timer shows wait duration
+
+Agents now see a live timer on the keypad the moment a call goes on hold. The timer's color changes once wait time crosses a set threshold, giving agents a clear visual cue to check back in with the customer. Thresholds are customizable per queue.
+
+AI Customer Experience (RingCX)
+
+Queue position announced in appropriate language
+
+Callers waiting in a queue now hear their position announced with pre-recorded, natural-sounding prompts in the correct language, replacing the previous text-to-speech approach. This creates a more localized experience for international customers.
+
+AI Customer Experience (RingCX)
+
+Synchronize all contacts into one list
+
+RingCX now syncs each agent's full RingEX contact list, including personal, Outlook, Google, and corporate directory contacts, into one searchable list inside the Integrated Softphone.
+
+AI Customer Experience (RingCX)
+
+Streamline workflow routing
+
+Workflow admins can now use variables in node settings, such as selecting a queue or audio prompt calculated at runtime. This avoids building large branching trees when destinations or prompts are numerous or driven by an external lookup.
+
+AI Customer Experience (RingCX)
+
+One-click links from reports to conversations
+
+Historical Analytics reports now include a clickable Thread URL column that jumps straight from a report row into the actual interaction thread. This removes the manual step of copying an Interaction ID and searching for it separately, saving time during compliance reviews and coaching.
+
+AI Meetings (AIM)
+
+Real-Time and post-meeting AI notes
+
+Live AI recaps capture key decisions and action items in real time. After the meeting, everyone gets an instant summary with translations for clear next steps.
+
+AI Meetings (AIM)
+
+Unified video AI admin settings
+
+Manage Video AI Notes, Live Transcripts, Closed Captions, and Translations from one AI section in Service Web settings, replacing scattered legacy toggles.
+
+AI Conversation Expert (ACE)
+
+Catch compliance risk before the audit
+
+ACE flags calls that touch HIPAA, PCI-DSS, or GDPR data as they happen and ranks them by severity. Every flag travels with the call, so no one shares it blind.
