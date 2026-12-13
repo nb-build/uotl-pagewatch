@@ -1,0 +1,135 @@
+Product News & Updates
+
+Skip to content
+
+Menu
+
+Menu
+
+Resource Center Home
+
+Dentrix Ascend Academy
+
+New User Resources
+
+Product News & Updates
+
+Practice Success
+
+Product News & Updates
+
+Keep up to date with product announcements and software releases.
+
+Release Guides
+
+December 2026
+
+Response Matrix (Single-Select) Quick-pick Type (Early Access Only)
+
+Surcharging for Saved Cards on File (Early Access Only)
+
+New Aged Receivables Report (Early Access Only)
+
+Automatic Text Messages for Missed Calls (Early Access Only; Ascend Phones)
+
+Referral Management (Early Access Only; Orthodontics)
+
+Schedule Quick Fill (Early Access Only)
+
+Ortho Payout Schedules (Early Access Only; Orthodontics)
+
+Organizational Structure with User Provisioning (Early Access Only)
+
+Adjustments by Procedure for Insurance Payments (Early Access Only)
+
+New Security Right for Future Payment Plans (Orthodontics)
+
+Searching for an Operatory and Providers for an Appointment
+
+Reassigning Credit Card Payments
+
+Calendar Zoom Improvement
+
+A2P 10DLC Support Expanded
+
+Changing Treatment Area Setting for Procedure Codes
+
+Reminder Wording Change for Multiple Appointments
+
+Charting Providers Available in Scheduling Areas
+
+Collecting Provider Data Using NPI Lookup
+
+Imaging 1.188
+
+November 2026
+
+Patient Forms Metrics
+
+Multi-codes Can Include Procedures with any Treatment Area
+
+Claims Manager
+
+Downgrades Appear During Benefits Import
+
+Filtering Patient Forms
+
+Future Payment Plans Enhancements (Orthodontics)
+
+Populating Fees for Alias Procedure Codes
+
+New Option for Handling Duplicate Quick-picks
+
+Pre-defined shapes for chart annotations
+
+Showing Group Number Mismatch During Benefits Import
+
+October 2026
+
+Automatic Secondary Eligibility Verifications
+
+Eligibility Manager – Appointment Readiness
+
+Provider Production & Collections Report
+
+Aged Receivables – Group by Provider
+
+ERA Payment Options Have Been Moved
+
+On-demand Forms Allow Provider Review
+
+Schedule template user rights
+
+Automatic Reminder for Incomplete Forms
+
+Reserve with Google in Google AI Mode
+
+Eligibility Manager – Import Benefits
+
+New Security Rights for Custom Imaging Procedures
+
+Release Guides Archive
+
+Quick Start Guides
+
+Eligibility Essentials
+
+Ascend Forms
+
+On-Demand Learning Center
+
+Product Videos
+
+Dentrix Ascend Detect AI
+
+Dentrix Ascend Online Payments Email
+
+Dentrix Ascend Pay
+
+Dentrix Ascend Online Payments Texting
+
+Voice Notes
+
+Privacy Policy
+
+• Built with GeneratePress
