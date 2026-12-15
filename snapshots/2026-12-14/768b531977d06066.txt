@@ -1,0 +1,277 @@
+Switching to Shepherd: data migration and onboarding
+
+ProductShepherd for AllWhy ShepherdResourcesCompanyPricing
+Log inSchedule a demo
+
+Product
+For every part of
+
+your practice
+Product overview →
+
+Run Your practicePractice managementRecords, scheduling, invoicing and inventoryShepherd ConnectTexting, reminders, pet portalShepherd PayPayments in the recordWellness PlansPreventive care plans in the recordShepherd InsightPractice dashboards and reports
+
+ShepherdAI →TranscribeAIAmbient transcription, doctor-controlledSummarizeAIPatient histories at a glanceDiagnoseAIClinical decision supportShepherd LensMobility screening from home videos
+
+Connect your toolsIntegrationsLabs, imaging, payments and moreShepherd Open APIConnect what you already use
+
+Shepherd for All
+Every type of practice. Everyone on your team.
+
+Every Type of practiceGeneral practiceEverything your practice needsUrgent care and ERKeep cases moving when it gets busyMobile and hybridWherever the appointment isMulti-location practicesEvery location, one loginEnterpriseFor groups of five or moreNew practicesAsk about our startup promotion!
+
+Everyone on the teamDoctorsRecords done in the roomTechniciansSee what's next at a glanceFront deskLess phone tagPractice managersFewer tools, fewer firesOwnersYour whole practice in view
+
+Why Shepherd
+Software that feels second nature, from people who've been there.
+
+Why ShepherdCustomer storiesPractices running on Shepherd
+
+Getting startedSwitching to ShepherdHow moving your data worksSecurity and SOC 2How we protect your data
+
+Resources
+Ideas, tools and events for veterinary teams.
+
+Read and watchBlogWorkflow, team and practice tipsWebinars and educationCE and podcasts with Dr. Jones
+
+Tools and eventsEventsFind us at a show near youMissed charges calculatorSee how much revenue you're losing
+
+Company
+More than 90% of our team come from veterinary clinics.
+
+CompanyAboutThe people behind ShepherdCareersJoin our flock
+
+CommunityGiving backOur nonprofit and volunteer workContactTalk to us
+
+ProductProduct overviewPractice managementShepherd ConnectShepherd PayWellness PlansShepherd InsightShepherd LensShepherdAIIntegrationsShepherd Open API
+
+Shepherd for AllGeneral practiceUrgent care and ERMobile and hybridMulti-location practicesEnterpriseNew practices
+
+Why ShepherdCustomer storiesSwitching to ShepherdSecurity and SOC 2
+
+ResourcesBlogWebinars and educationEventsMissed charges calculator
+
+CompanyAboutCareersGiving backContactPricing
+
+Log inSchedule a demo
+
+Switching to Shepherd
+
+Switch without stopping the day.
+
+Keep working in your current system while we bring your records over and train your team. Most practices go live in 8 to 10 weeks.
+
+Schedule a demo
+
+Data import
+
+Done
+
+Clients
+
+Imported
+
+Patients
+
+Imported
+
+Medical history
+
+Imported
+
+Launch day: your team is ready to thrive!
+
+How switching works
+
+Your records come with you.
+
+Shepherd has helped more than 1,500 practices make the move. A dedicated onboarding specialist runs the plan, so your team knows what's next every week.
+
+Onboarding specialist
+
+One person guiding the switch.
+
+Your onboarding specialist has worked in clinics. They build a training plan by role and stay with you through launch day.
+
+No planned downtime
+
+Keep your current system running.
+
+Onboarding and data migration run in the background while your team keeps working in your current PIMS.
+
+Data migration
+
+Patient history moves over.
+
+Our Data Migration Tool maps your records point to point, so client info, medical history and vaccines land where they belong.
+
+Training
+
+Training that fits the shift.
+
+Your champion assigns setup tasks in the onboarding platform. Everyone else trains for their own role in short sessions.
+
+Road to launch
+
+From kickoff to launch day.
+
+Onboarding, setup, training and data migration happen side by side.
+
+1
+
+Kickoff
+
+Meet your guide
+
+Meet your onboarding specialist and pick one champion user to lead the switch. Plan on 2 to 4 hours a week for that person.
+
+2
+
+Setup
+
+Build your Shepherd
+
+Start from exam templates, forms and the top 500 products and services already in Shepherd. Then set pricing and appointment types.
+
+3
+
+Data
+
+Bring your records
+
+Our data team migrates your records in the background. You check 10 to 15 records side by side with your old system before the final import.
+
+4
+
+Training
+
+Practice first
+
+Short training sessions by role, so each person learns the parts of Shepherd that fit their day.
+
+5
+
+Launch day
+
+Go live
+
+Move to Shepherd with your onboarding specialist and our support team on hand for the first day.
+
+“I thought the startup and the process of transferring files would be the hard part, but Shepherd made it really easy.”
+
+Melissa Wimsett, Hospital Administrator · Douglas Animal Hospital
+Customer stories →
+
+Data migration
+
+What comes over.
+
+Clients and co-owners
+
+Patients
+
+Medical records
+
+Appointments
+
+Vaccines
+
+Prescriptions
+
+Lab results
+
+Reminders
+
+Client balances and credits
+
+Client and patient alerts
+
+Microchip numbers
+
+Diagnoses
+
+Vitals
+
+Rabies tags
+
+Products and services
+
+Questions
+
+What switching practices ask us.
+
+How long does switching take?
+
+Most practices go live in 8 to 10 weeks. Your timeline depends on your current PIMS, the partner tools you use and how fast setup and training get done.
+
+How much time will it take my team?
+
+Plan on 2 to 4 hours a week from your champion user. Each person's training checklist takes about three hours, and your onboarding specialist helps you fit it around the schedule.
+
+Do our lab and partner integrations move over?
+
+Lab history comes over with the medical record. Lab and partner integrations get set up again during onboarding, and we help you through each one.
+
+What if we're coming from paper records?
+
+You don't have to go paperless overnight. Scan charts for the next few days of appointments and drag them into the record, then add more as you have time.
+
+Do we have to rebuild our inventory?
+
+No. We migrate your inventory items. It's a good time to leave behind what you haven't used in a year and clean up names, units and reorder points.
+
+Will launch week slow us down?
+
+Your team trains by role before launch day, and our support team is on hand when you go live. Practices tell us launch week feels close to a normal week.
+
+What if our internet goes down?
+
+Keep a PDF of the day's schedule and a few SOAP templates on hand. A mobile hotspot covers most outages, and we review your setup with you before launch.
+
+Opening a new practice?
+
+There's usually nothing to migrate. We help you set up Shepherd before opening day. See Shepherd for new practices.
+
+More from Shepherd
+
+Keep exploring.
+
+Customer stories
+
+Practices like yours, in their words.
+
+Learn more →
+
+Integrations
+
+Labs, imaging and more in the record.
+
+Learn more →
+
+Security
+
+Your practice data, protected.
+
+Learn more →
+
+Shepherd for
+
+your whole practice.
+
+Shepherd covers every part of your practice and works for everyone on your team.
+
+Schedule a demo
+
+ProductProduct overviewPractice managementShepherd ConnectShepherd PayWellness PlansShepherd InsightShepherd LensAI toolsIntegrationsShepherd Open API
+
+Shepherd for AllGeneral practiceUrgent care and ERMobile and hybridMulti-locationEnterpriseNew practices
+
+Why ShepherdCustomer storiesSwitching to ShepherdSecurity and SOC 2Pricing
+
+ResourcesBlogEventsWebinars and educationMissed charges calculator
+
+CompanyAboutCareersGiving backContact
+
+Shepherd Veterinary Solutions LLC
+
+Terms of UsePrivacy PolicyWeb Accessibility StatementDo Not Sell or Share My Personal InformationLimit the Use of My Sensitive Personal Information

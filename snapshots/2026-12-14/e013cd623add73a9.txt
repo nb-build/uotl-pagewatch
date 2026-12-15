@@ -1,0 +1,361 @@
+Insurance Agency Client Workflows | GloveBox
+
+Skip to main content
+
+Platform
+
+Workflows
+
+Features
+
+Integrations
+
+Testimonials
+
+Login
+
+Schedule a Demo
+
+01.
+
+The Client Experience Layer
+
+Your agency. Your brand. Your client experience.
+
+Give routine service a better home.
+
+Give policyholders a branded place to handle ID cards, billing, documents, and routine requests—while your team stays available for the work that needs a personal touch.
+
+Schedule a Demo
+
+Agency-branded experience
+
+ID cards, billing & service
+
+Structured requests for your team
+
+Original concept / ClientHub
+
+Your agency
+
+ClientHub
+
+Your Coverage
+
+Policy overview & documents
+
+Auto Policy
+
+Personal
+
+Example
+
+Sample document
+
+ID cardsView & share
+
+Pay a billManage billing
+
+Service request
+
+Start a conversation
+
+Home
+
+Policies
+
+Support
+
+Vehicle
+
+Policy overview
+
+Policy overview
+
+Access ID card
+
+Pay a bill
+
+Service request
+
+Direct AMS Data Connections
+
+GloveBox connects directly to your agency management system's data so policyholders can access policies, documents, and auto ID cards effortlessly. Select your AMS to see how it works.
+
+GloveBox is the client experience layer of your agency's tech stack. Your AMS stays your system of record; GloveBox works alongside it with two products: ClientHub, a branded digital store where clients handle ID cards, documents, billing, and service requests on their own schedule, and GloveBox HQ, where your team configures how those workflows work and receives structured requests ready to act on.
+GloveBox is SOC 2 compliant
+
+01.
+One place for every routine need.
+
+Explore original illustrations of the client-facing moments GloveBox can bring together under your agency brand.
+
+Claims Center
+
+Claims CenterHere when you need us
+
+What happened?
+
+Start a claim
+
+Guide them through the worst day.
+
+A clear next step helps clients feel supported when the stakes are highest.
+
+Illustrative workflow
+
+Digital ID Cards
+
+Automobile ID card
+
+Progressive
+
+Personal Auto · Active
+
+Policy number
+
+3456536345Effective date
+
+08/26/2026
+
+Proof of insurance in seconds.
+
+Offline-ready access for the moments clients need it most.
+
+Illustrative workflow
+
+Marketplace
+
+PProgressiveFull coverage$1,240/yrBest value
+
+TTravelersFull coverage$1,185/yrCompare
+
+SSafecoFull coverage$1,310/yrExplore
+
+Shop, quote, and explore.
+
+Give clients a simple starting point for their next coverage conversation.
+
+Illustrative workflow
+
+01 / 06
+
+Illustrative examples — final availability depends on agency setup
+
+482,724 Self-Service Requests23,752 Quote Requests$21.7M New Premium1,000+ Agencies Growing3.5M+ Policyholders
+
+482,724 Self-Service Requests23,752 Quote Requests$21.7M New Premium1,000+ Agencies Growing3.5M+ Policyholders
+
+THE SHIFT
+
+When phone and email are the only option, agency growth creates more service pressure.
+
+Routine client needs can create an endless cycle of calls, inbox traffic, missing information, and follow-up. As an agency grows, that often means greater service pressure, higher overhead, and fewer hours for high-value client conversations.
+
+FRAGMENTED
+
+The traditional phone and email workflow
+
+Clients call or email during business hours
+
+Requests enter a phone queue or inbox
+
+Your team follows up to collect the right information
+
+More clients can mean more manual service work
+
+STREAMLINED
+
+The GloveBox-enabled workflow
+
+Clients enter your agency-branded experience from the web or mobile
+
+They self-serve where appropriate or submit a structured request
+
+Each request follows the workflow and routing your agency configured
+
+Your team spends less time on repetitive follow-up
+
+Better client access. More efficient agency workflows. More capacity for profitable, scalable growth.
+
+Two products. One connected workflow.
+
+ClientHub provides the consumer-friendly digital store clients expect. GloveBox HQ provides the structured command center your agency needs.
+
+Service requestQuote & referral
+
+Client side
+ClientHub · Start a request
+
+Start here
+
+Vehicle updateService request
+
+Vehicle2018 Subaru Outback
+
+RequestAdd to personal auto
+
+Preferred contactEmail
+
+Review request
+
+Update a vehicle
+
+A branded place to begin
+
+Agency side
+GloveBox HQ · Ready for review
+
+Next step
+
+Incoming work1 new
+
+Request typeVehicle update
+
+Line of businessPersonal Lines
+
+DestinationCSR queue
+
+Ready for review
+
+Personal Lines queue
+
+A clearer place to act
+
+A client starts a routine update in ClientHub. Your team gets the context needed to take the next step in HQ.
+
+HOW IT WORKS
+
+03. The clearer path
+From service request to new revenue
+
+Every routine request your clients can handle in a clear digital path gives your team more room for the conversations that need a personal touch.
+
+The path01 / 05
+
+A routine need
+
+A policyholder needs something.
+
+An ID card, billing detail, or basic policy update — the everyday work that often starts as a phone call.
+
+Client need
+
+ID card or update
+
+Starts here
+
+A routine request
+
+Illustrative concept — the exact path depends on agency setup
+
+01A routine needStep 01A policyholder needs something.An ID card, billing detail, or basic policy update — the everyday work that often starts as a phone call.02ClientHubStep 02They have a clearer place to start.Your agency-branded digital store gives clients a simple way to find the service or sales path that fits.03A coverage pathStep 03The next conversation is easier to find.While they are there, clients can explore coverage paths or start a quote conversation that fits the agency’s goals.04GloveBox HQStep 04Your team gets a clearer handoff.When a request needs your team, the context arrives in HQ as a structured place to review and take the next step.05More room to growStep 05Your team has room for high-value work.With routine needs on a clearer path, the team can stay focused on renewals, coverage reviews, and relationship-building.
+
+02. Platform overview
+Your agency. Your app. Your rules.
+
+Show clients a branded place to start, while your team decides what belongs there and how the work moves forward.
+
+View the platform
+
+9:41
+
+YOUR AGENCY
+
+ClientHub
+
+Welcome back
+
+Your coverage at a glance.
+
+3 active policies · 2 quick actions
+
+Pay a bill
+
+ID cards
+
+Recent activity
+
+Policy documents available
+
+HomePoliciesHelpMore
+
+Agency-controlled experience
+
+Your app, built around your rules.
+
+Choose the branded client paths that fit your agency, then configure the workflows behind them in GloveBox HQ.
+
+Your BrandID CardsMarketplacePolicyAssistQuick ActionsMenu Now
+
+ClientHub
+
+Your agency, up front.
+
+Start with a client experience that carries your name, voice, and point of view.
+
+Explore ClientHub See GloveBox HQ
+
+Illustrative concept — final modules depend on agency setup
+
+SOC 2 compliant
+
+Enterprise-grade security built for insurance data.
+
+Your agency's book and policyholder records are protected by independently audited SOC 2 controls, encryption in transit and at rest, and strict role-based access controls.
+Explore Our Full Security Page
+
+Independently Audited SOC 2
+
+Rigorous controls for data protection, availability, and confidentiality.
+
+Role-Based Access Controls
+
+Logical separation of agency data with modern passwordless client authentication.
+
+Encrypted Cloud Infrastructure
+
+Encryption in transit and at rest with continuous security monitoring.
+
+It's time to build a scalable client experience.
+
+Reduce phone calls, streamline workflows, and give your clients the modern digital store they expect.
+
+Schedule a Demo
+No commitment required
+
+The insurance agency client portal built for adoption, service deflection, and CSR capacity.
+
+Platform
+
+ClientHub
+
+GloveBox HQ
+
+PolicyAssist
+
+Embedded Marketplace
+
+White Label
+
+Company
+
+Results
+
+Contact
+
+Carriers
+
+All Integrations
+
+Resources
+
+FAQ
+
+Logins
+
+Agency Login
+
+Security & PrivacyPrivacy PolicyTerms of ServiceSOC 2 ComplianceAccessibilityDo Not Sell or Share My Personal Information
+
+GloveBox. All rights reserved.
