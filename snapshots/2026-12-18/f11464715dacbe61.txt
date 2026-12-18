@@ -1,0 +1,150 @@
+AI Texting (Alpha) | Housecall Pro Help Center
+
+Skip to main content
+
+EnglishEspañol
+English
+
+EnglishEspañol
+English
+
+Search for articles...
+
+All Collections
+
+AI Team
+
+CSR AI
+
+AI Texting (Alpha)
+
+AI Texting (Alpha)
+
+Updated yesterday
+
+Table of contents
+
+AI Texting replies to your customers' texts when you can't get to your phone, like when you're on a job or it's after hours. It can answer questions, book work, and help with existing appointments, and it hands anything else to your team. You choose what it handles. By default, it also keeps notes of each conversation.
+
+🚀 AI Texting is in alpha, so only a small group of Pros has it right now.
+
+Features may change as we improve it, and we'd love your feedback.
+
+Share it with us here.
+
+Who can use it
+
+To use AI Texting, your business needs to be registered for texting in Housecall Pro. If you haven't registered yet, you'll see a Register my business button on the AI Texting card. AI Texting is included on all Core SaaS plans, so there's nothing extra to buy.
+
+Turning it on or off
+
+To turn AI Texting on or off:
+
+Go to Settings > Inbox > Text Messaging.
+
+Toggle AI Texting on or off on the AI Texting card.
+
+⚙️ AI Texting is available when your business joins the alpha, and it stays off until you turn it on. AI Texting has its own settings. CSR AI phone answering and website chat are still set up under Team > AI Team > CSR AI.
+
+Choosing what it can do
+
+To choose what AI Texting can do:
+
+Go to Settings > Inbox > Text Messaging.
+
+Click Edit next to Rules in the AI Texting card.
+
+Select one of the following options, then click Save:
+
+Always on
+
+During business hours
+
+During after hours.
+
+What AI Texting can do
+
+AI Texting can handle these customer requests:
+
+Answer questions about your business. It can answer questions about your hours, service area, payment methods and other common topics, using the details you've saved.
+
+Book work. What happens depends on your booking settings:
+
+If customers can book a time, it offers open times and books the appointment.
+
+If you take requests instead, it saves the request and tells the customer your team will reach out to set a time.
+
+If you don't have services set up for booking, it tells the customer your team will reach out and passes the conversation to you.
+
+It never tells a customer they're booked unless the booking actually went through.
+
+Reschedule or cancel. It does this only if you allow it. Otherwise it tells the customer your team will reach out and passes the conversation to you.
+
+Answer questions about existing appointments. It looks up the appointment before giving a time and never guesses. If it can't find one, it tells the customer someone will follow up.
+
+Talk about pricing. It shares prices only if your settings allow it. Otherwise it says pricing depends on the job and will be discussed before any work begins.
+
+Use earlier messages. It can see earlier texts with the same customer, so customers don't have to repeat themselves.
+
+When it passes a conversation to your team
+
+When AI Texting passes a conversation to your team, it tells the customer someone will get back to them, then sends your team an alert in the app with the reason.
+
+It does this when a customer:
+
+Wants to negotiate a price
+
+Sends a photo or video (AI Texting can't view them)
+
+Wants to make a payment
+
+Asks for a person or doesn't want to text with AI
+
+Has a booking that failed even after another time was offered
+
+Asks for anything else it can't handle
+
+Your team isn't alerted about conversations AI Texting handles on its own. You can read them anytime in the inbox.
+
+Taking over a conversation
+
+To take over a conversation, text the customer from the conversation. AI Texting pauses for 2 hours after anyone on your team texts the customer, and for 2 hours after it hands a conversation off. Opening the conversation doesn't pause it, so send a reply when you want to step in.
+
+You'll find these conversations in Inbox > Chats.
+
+Spam and opting out
+
+AI Texting doesn't reply to spam or promotional texts. Customers can reply STOP to stop getting texts.
+
+Related articles
+
+CSR AI Overview
+
+CSR AI Chat Answering
+
+CSR AI Best Practices and FAQs
+
+Getting Started with CSR AI
+
+AI Team Overview
+
+Need help?
+
+We're here for you! Chat with Support using the Blue Chat Bubble in your Housecall Pro account, or give us a call at (858) 842-5746.
+
+Related Articles
+
+AI Team Overview
+
+CSR AI Overview
+
+CSR AI Best Practices and FAQs
+
+CSR AI Chat Answering
+
+Getting Started with CSR AI
+
+Did this answer your question?
+Disappointed Reaction😞Neutral Reaction😐Smiley Reaction😃
+
+Table of contents
